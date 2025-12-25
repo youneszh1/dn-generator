@@ -4,6 +4,7 @@ import { useTheme } from "next-themes"
 import { MagicCard } from "../ui/magic-card";
 import { Button } from "../ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "../ui/card";
+import { BorderBeam } from "../ui/border-beam";
 
 
 function SuperCard() {
@@ -27,6 +28,7 @@ function SuperCard() {
                     <CardFooter className="border-border border-t p-4 [.border-t]:pt-4">
                         <Button className="w-full">Button</Button>
                     </CardFooter>
+                    <BorderBeam duration={8} size={50} />
                 </MagicCard>
             </Card>
         </>

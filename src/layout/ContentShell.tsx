@@ -28,9 +28,10 @@ const ContentShell: React.FC<ContentShellProps> = ({ children }) => {
           />
         </div>
       </div>
-      <div className="mt-6 rounded-xl border border-dashed border-border/80 p-4 text-sm text-foreground/70">
+      <div className="h-1/2 mt-6 rounded-xl border border-dashed border-border/80 p-4 text-sm text-foreground/70">
         {children}
       </div>
+
     </Surface>
   )
 }

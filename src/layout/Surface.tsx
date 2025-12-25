@@ -1,7 +1,7 @@
 import React from "react"
 import { useTheme } from "next-themes"
 
-import { Card } from "@/components/ui/card"
+// import { Card } from "@/components/ui/card"
 import { MagicCard } from "@/components/ui/magic-card"
 import { cn } from "@/lib/utils"
 
@@ -18,9 +18,9 @@ const Surface: React.FC<SurfaceProps> = ({ className, children, withPadding = tr
   const frameRing = isDark ? "ring-white/5" : "ring-black/5"
 
   return (
-    <Card className="w-full border-none bg-transparent p-0 shadow-none">
+    // <Card className=" border-none bg-transparent p-0 shadow-none">
       <MagicCard
-        className="p-0"
+        className="p-0 rounded-2xl bg-transparent shadow-none"
         gradientColor={theme === "dark" ? "#262626" : "#D9D9D955"}
       >
         <div
@@ -30,10 +30,12 @@ const Surface: React.FC<SurfaceProps> = ({ className, children, withPadding = tr
             className
           )}
         >
+          
           {children}
         </div>
+        
       </MagicCard>
-    </Card>
+    // </Card>
   )
 }
 

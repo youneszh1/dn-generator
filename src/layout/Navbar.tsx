@@ -2,8 +2,8 @@ import React from "react"
 import { FiMenu } from "react-icons/fi"
 
 import { Button } from "@/components/ui/button"
+import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler"
 import Surface from "@/layout/Surface"
-import ThemeToggleButton from "@/layout/ThemeToggleButton"
 
 type NavbarProps = {
   onToggleSidebar: () => void
@@ -39,7 +39,7 @@ const Navbar: React.FC<NavbarProps> = ({ onToggleSidebar, isMobile }) => {
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <ThemeToggleButton />
+          <AnimatedThemeToggler className="h-10 w-10 grid place-items-center rounded-full border border-border bg-transparent text-foreground hover:bg-foreground/5 transition" />
         </div>
       </div>
     </Surface>
