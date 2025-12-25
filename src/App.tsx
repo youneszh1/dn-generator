@@ -1,12 +1,12 @@
+import Layout from "./Layout"
 
-import SuperCard from "./components/magicui/SuperCard"
 
 
 function App() {
   
   return (
     <>  
-      <SuperCard />
+      <Layout />
     </>
   )
 }
