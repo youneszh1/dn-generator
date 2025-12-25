@@ -11,6 +11,7 @@ type Burst = {
   y: number
   size: number
   color: string
+  mode: React.CSSProperties["mixBlendMode"]
 }
 
 const ThemeToggleButton: React.FC = () => {
@@ -20,8 +21,8 @@ const ThemeToggleButton: React.FC = () => {
   const [burstActive, setBurstActive] = useState(false)
   const buttonRef = useRef<HTMLButtonElement | null>(null)
 
-  const duration = 480
-  const easing = "cubic-bezier(0.22, 1, 0.36, 1)"
+  const duration = 620
+  const easing = "cubic-bezier(0.16, 1, 0.3, 1)"
 
   useEffect(() => setMounted(true), [])
 
@@ -31,21 +32,22 @@ const ThemeToggleButton: React.FC = () => {
   const handleToggle = () => {
     const next = isDark ? "light" : "dark"
     const targetColor = next === "dark" ? "oklch(0.145 0 0)" : "oklch(1 0 0)"
+    const blendMode = next === "dark" ? "multiply" : "screen"
 
     const rect = buttonRef.current?.getBoundingClientRect()
     const x = rect ? rect.left + rect.width / 2 : window.innerWidth / 2
     const y = rect ? rect.top + rect.height / 2 : window.innerHeight / 2
     const size = Math.hypot(window.innerWidth, window.innerHeight) * 2
 
-    const payload: Burst = { id: Date.now(), x, y, size, color: targetColor }
+    const payload: Burst = { id: Date.now(), x, y, size, color: targetColor, mode: blendMode }
     setBurst(payload)
 
     requestAnimationFrame(() => setBurstActive(true))
 
-    setTimeout(() => setTheme(next), 40)
+    setTimeout(() => setTheme(next), 120)
 
     setTimeout(() => setBurstActive(false), duration)
-    setTimeout(() => setBurst(null), duration + 120)
+    setTimeout(() => setBurst(null), duration + 140)
   }
 
   const burstOverlay = useMemo(() => {
@@ -57,9 +59,10 @@ const ThemeToggleButton: React.FC = () => {
       left: burst.x,
       top: burst.y,
       transform: `translate(-50%, -50%) scale(${burstActive ? 1 : 0.001})`,
-      transition: `transform ${duration}ms ${easing}, opacity ${duration}ms ease`,
+      transition: `transform ${duration}ms ${easing}, opacity ${duration}ms ${easing}`,
       background: burst.color,
-      opacity: 0.9,
+      opacity: burstActive ? 0.38 : 0,
+      mixBlendMode: burst.mode,
     }
 
     return createPortal(
