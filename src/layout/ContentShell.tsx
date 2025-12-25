@@ -9,7 +9,7 @@ type ContentShellProps = {
 
 const ContentShell: React.FC<ContentShellProps> = ({ children }) => {
   return (
-    <Surface className="h-full min-h-[60vh]">
+    <Surface className="h-screen min-h-[60vh]">
       <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div className="space-y-1">
           <p className="text-xs uppercase tracking-[0.2em] text-foreground/60">Generator</p>

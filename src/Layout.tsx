@@ -20,11 +20,11 @@ const LayoutChrome: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground transition-colors">
-      <div className={cn("mx-auto flex min-h-screen max-w-6xl flex-col gap-4", shellPadding)}>
+      <div className={cn("mx-auto flex min-h-screen max-w-12xl flex-col gap-4", shellPadding)}>
         <Navbar isMobile={isMobile} onToggleSidebar={() => setSidebarOpen((prev) => !prev)} />
-        <div className="flex flex-1 flex-col gap-4 lg:flex-row lg:items-stretch">
+        <div className="flex flex-1 flex-col gap-4 md:flex-row">
           <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} isMobile={isMobile} />
-          <div className="flex-1 h-full">
+          <div className="flex-1">
             <ContentShell>
               <Outlet />
             </ContentShell>

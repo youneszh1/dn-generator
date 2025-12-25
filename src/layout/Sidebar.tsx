@@ -25,8 +25,8 @@ const navItems: NavItem[] = [
 
 const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
   const content = (
-    <Surface className="h-full" withPadding>
-      <div className="mb-3 flex items-center justify-between">
+    <Surface className={cn(isMobile ? "h-[calc(100vh-3rem)]" : "h-screen", "overflow-y-auto")} withPadding>
+      <div className="mb-2 flex items-center justify-between">
         <div>
           <p className="text-xs uppercase tracking-[0.2em] text-foreground/60">Workspace</p>
           <p className="text-sm font-semibold text-foreground">Navigation</p>
@@ -74,13 +74,13 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
 
   if (isMobile) {
     return isOpen ? (
-      <div className="fixed inset-0 z-40 flex items-start justify-end bg-black/50 px-4 py-6 backdrop-blur-sm">
+      <div className="fixed inset-0 z-40 flex items-start justify-start bg-black/50 px-4 py-6 backdrop-blur-sm">
         <div className="w-full max-w-xs">{content}</div>
       </div>
     ) : null
   }
 
-  return <div className="h-full w-full max-w-xs lg:w-64">{content}</div>
+  return <div className="h-full w-full md:w-64 md:flex-shrink-0">{content}</div>
 }
 
 export default Sidebar
