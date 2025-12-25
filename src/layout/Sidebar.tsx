@@ -1,5 +1,5 @@
-import React from "react"
-import { FiChevronRight, FiGlobe, FiGrid, FiSearch, FiX } from "react-icons/fi"
+import React, { useEffect, useRef, useState } from "react"
+import { FiArrowLeft, FiChevronRight, FiGlobe, FiGrid, FiSearch } from "react-icons/fi"
 
 import { Button } from "@/components/ui/button"
 import Surface from "@/layout/Surface"
@@ -24,6 +24,36 @@ const navItems: NavItem[] = [
 ]
 
 const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
+  const transitionMs = 350
+  const [shouldRender, setShouldRender] = useState(isOpen)
+  const [isVisible, setIsVisible] = useState(isOpen)
+  const previousOverflow = useRef<string | undefined>(undefined)
+
+  useEffect(() => {
+    if (isOpen) {
+      setShouldRender(true)
+      requestAnimationFrame(() => setIsVisible(true))
+    } else {
+      setIsVisible(false)
+      const timeout = setTimeout(() => setShouldRender(false), transitionMs)
+      return () => clearTimeout(timeout)
+    }
+  }, [isOpen])
+
+  useEffect(() => {
+    if (!isMobile) return
+
+    if (isOpen) {
+      previousOverflow.current = document.body.style.overflow
+      document.body.style.overflow = "hidden"
+      return () => {
+        document.body.style.overflow = previousOverflow.current ?? ""
+      }
+    }
+
+    document.body.style.overflow = previousOverflow.current ?? ""
+  }, [isOpen, isMobile])
+
   const content = (
     <Surface className={cn(isMobile ? "h-[calc(100vh-3rem)]" : "h-screen", "overflow-y-auto")} withPadding>
       {isMobile ? (
@@ -44,9 +74,9 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
               variant="ghost"
               onClick={onClose}
               aria-label="Close sidebar"
-              className="h-9 w-9 rounded-full border border-border cursor-pointer"
+              className="h-9 w-9  rounded-full border cursor-pointer border-border hover:border-foreground"
             >
-              <FiX className="h-4 w-4" />
+              <FiArrowLeft className="h-4 w-4" />
             </Button>
           </div>
           <div className="h-px w-full bg-border/70" />
@@ -87,13 +117,19 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
   )
 
   if (isMobile) {
-    return isOpen ? (
+    return shouldRender ? (
       <div
-        className="fixed inset-0 z-40 flex items-start justify-start bg-black/50 px-4 py-6 backdrop-blur-sm"
-        onClick={onClose}
+        className={cn(
+          "fixed inset-0 z-40 flex items-start justify-start px-4 py-6 backdrop-blur-sm transition-opacity duration-300",
+          isVisible ? "bg-black/50 opacity-100" : "bg-black/50 opacity-0"
+        )}
+        onClick={isVisible ? onClose : undefined}
       >
         <div
-          className="w-full max-w-xs"
+          className={cn(
+            "w-full max-w-xs transform rounded-xl bg-transparent transition-transform duration-300 ease-out",
+            isVisible ? "translate-x-0" : "-translate-x-full"
+          )}
           onClick={(e) => e.stopPropagation()}
         >
           {content}
