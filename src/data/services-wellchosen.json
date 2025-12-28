@@ -1,0 +1,730 @@
+[
+    {
+        "id": 1,
+        "niche": "Home Services",
+        "services": [
+            { "id": 1, "name": "Plumber" },
+            { "id": 2, "name": "Plumbing" },
+            { "id": 3, "name": "PlumbingServices" },
+            { "id": 4, "name": "TrustedPlumber" },
+            { "id": 5, "name": "TopPlumber" },
+            { "id": 6, "name": "VipPlumber" },
+            { "id": 7, "name": "ProPlumber" },
+            { "id": 8, "name": "ElitePlumber" }
+        ]
+    },
+    {
+        "id": 2,
+        "niche": "Auto Services",
+        "services": [
+            { "id": 1, "name": "Mechanic" },
+            { "id": 2, "name": "AutoRepair" },
+            { "id": 3, "name": "AutoRepairServices" },
+            { "id": 4, "name": "TrustedMechanic" },
+            { "id": 5, "name": "TopMechanic" },
+            { "id": 6, "name": "VipMechanic" },
+            { "id": 7, "name": "ProMechanic" },
+            { "id": 8, "name": "EliteMechanic" }
+        ]
+    },
+    {
+        "id": 3,
+        "niche": "IT Services",
+        "services": [
+            { "id": 1, "name": "ITSupport" },
+            { "id": 2, "name": "TechSupport" },
+            { "id": 3, "name": "ITSupportServices" },
+            { "id": 4, "name": "TrustedITSupport" },
+            { "id": 5, "name": "TopITSupport" },
+            { "id": 6, "name": "VipITSupport" },
+            { "id": 7, "name": "ProITSupport" },
+            { "id": 8, "name": "EliteITSupport" }
+        ]
+    },
+    {
+        "id": 4,
+        "niche": "Event Services",
+        "services": [
+            { "id": 1, "name": "EventPlanner" },
+            { "id": 2, "name": "EventPlanning" },
+            { "id": 3, "name": "EventPlanningServices" },
+            { "id": 4, "name": "TrustedEventPlanner" },
+            { "id": 5, "name": "TopEventPlanner" },
+            { "id": 6, "name": "VipEventPlanner" },
+            { "id": 7, "name": "ProEventPlanner" },
+            { "id": 8, "name": "EliteEventPlanner" }
+        ]
+    },
+    {
+        "id": 5,
+        "niche": "Health & Wellness Services",
+        "services": [
+            { "id": 1, "name": "WellnessCoach" },
+            { "id": 2, "name": "Wellness" },
+            { "id": 3, "name": "WellnessServices" },
+            { "id": 4, "name": "TrustedWellnessCoach" },
+            { "id": 5, "name": "TopWellnessCoach" },
+            { "id": 6, "name": "VipWellnessCoach" },
+            { "id": 7, "name": "ProWellnessCoach" },
+            { "id": 8, "name": "EliteWellnessCoach" }
+        ]
+    },
+    {
+        "id": 6,
+        "niche": "Beauty & Personal Care Services",
+        "services": [
+            { "id": 1, "name": "HairStylist" },
+            { "id": 2, "name": "Salon" },
+            { "id": 3, "name": "SalonServices" },
+            { "id": 4, "name": "TrustedHairStylist" },
+            { "id": 5, "name": "TopHairStylist" },
+            { "id": 6, "name": "VipHairStylist" },
+            { "id": 7, "name": "ProHairStylist" },
+            { "id": 8, "name": "EliteHairStylist" }
+        ]
+    },
+    {
+        "id": 7,
+        "niche": "Education & Tutoring Services",
+        "services": [
+            { "id": 1, "name": "Tutor" },
+            { "id": 2, "name": "Tutoring" },
+            { "id": 3, "name": "TutoringServices" },
+            { "id": 4, "name": "TrustedTutor" },
+            { "id": 5, "name": "TopTutor" },
+            { "id": 6, "name": "VipTutor" },
+            { "id": 7, "name": "ProTutor" },
+            { "id": 8, "name": "EliteTutor" }
+        ]
+    },
+    {
+        "id": 8,
+        "niche": "Professional Business Services",
+        "services": [
+            { "id": 1, "name": "Consultant" },
+            { "id": 2, "name": "BusinessConsulting" },
+            { "id": 3, "name": "BusinessConsultingServices" },
+            { "id": 4, "name": "TrustedConsultant" },
+            { "id": 5, "name": "TopConsultant" },
+            { "id": 6, "name": "VipConsultant" },
+            { "id": 7, "name": "ProConsultant" },
+            { "id": 8, "name": "EliteConsultant" }
+        ]
+    },
+    {
+        "id": 9,
+        "niche": "Financial Services",
+        "services": [
+            { "id": 1, "name": "Accountant" },
+            { "id": 2, "name": "Accounting" },
+            { "id": 3, "name": "AccountingServices" },
+            { "id": 4, "name": "TrustedAccountant" },
+            { "id": 5, "name": "TopAccountant" },
+            { "id": 6, "name": "VipAccountant" },
+            { "id": 7, "name": "ProAccountant" },
+            { "id": 8, "name": "EliteAccountant" }
+        ]
+    },
+    {
+        "id": 10,
+        "niche": "Legal Services",
+        "services": [
+            { "id": 1, "name": "Lawyer" },
+            { "id": 2, "name": "Legal" },
+            { "id": 3, "name": "LegalServices" },
+            { "id": 4, "name": "TrustedLawyer" },
+            { "id": 5, "name": "TopLawyer" },
+            { "id": 6, "name": "VipLawyer" },
+            { "id": 7, "name": "ProLawyer" },
+            { "id": 8, "name": "EliteLawyer" }
+        ]
+    },
+    {
+        "id": 11,
+        "niche": "Real Estate Services",
+        "services": [
+            { "id": 1, "name": "Realtor" },
+            { "id": 2, "name": "RealEstate" },
+            { "id": 3, "name": "RealEstateServices" },
+            { "id": 4, "name": "TrustedRealtor" },
+            { "id": 5, "name": "TopRealtor" },
+            { "id": 6, "name": "VipRealtor" },
+            { "id": 7, "name": "ProRealtor" },
+            { "id": 8, "name": "EliteRealtor" }
+        ]
+    },
+    {
+        "id": 12,
+        "niche": "Hospitality & Travel Services",
+        "services": [
+            { "id": 1, "name": "TravelAgent" },
+            { "id": 2, "name": "TravelPlanning" },
+            { "id": 3, "name": "TravelServices" },
+            { "id": 4, "name": "TrustedTravelAgent" },
+            { "id": 5, "name": "TopTravelAgent" },
+            { "id": 6, "name": "VipTravelAgent" },
+            { "id": 7, "name": "ProTravelAgent" },
+            { "id": 8, "name": "EliteTravelAgent" }
+        ]
+    },
+    {
+        "id": 13,
+        "niche": "Pet Services",
+        "services": [
+            { "id": 1, "name": "PetGroomer" },
+            { "id": 2, "name": "PetCare" },
+            { "id": 3, "name": "PetCareServices" },
+            { "id": 4, "name": "TrustedPetGroomer" },
+            { "id": 5, "name": "TopPetGroomer" },
+            { "id": 6, "name": "VipPetGroomer" },
+            { "id": 7, "name": "ProPetGroomer" },
+            { "id": 8, "name": "ElitePetGroomer" }
+        ]
+    },
+    {
+        "id": 14,
+        "niche": "Creative & Media Services",
+        "services": [
+            { "id": 1, "name": "Designer" },
+            { "id": 2, "name": "MediaDesign" },
+            { "id": 3, "name": "MediaServices" },
+            { "id": 4, "name": "TrustedDesigner" },
+            { "id": 5, "name": "TopDesigner" },
+            { "id": 6, "name": "VipDesigner" },
+            { "id": 7, "name": "ProDesigner" },
+            { "id": 8, "name": "EliteDesigner" }
+        ]
+    },
+    {
+        "id": 15,
+        "niche": "Logistics & Delivery Services",
+        "services": [
+            { "id": 1, "name": "Courier" },
+            { "id": 2, "name": "Delivery" },
+            { "id": 3, "name": "DeliveryServices" },
+            { "id": 4, "name": "TrustedCourier" },
+            { "id": 5, "name": "TopCourier" },
+            { "id": 6, "name": "VipCourier" },
+            { "id": 7, "name": "ProCourier" },
+            { "id": 8, "name": "EliteCourier" }
+        ]
+    },
+    {
+        "id": 16,
+        "niche": "Maintenance & Repair Services",
+        "services": [
+            { "id": 1, "name": "Technician" },
+            { "id": 2, "name": "Repair" },
+            { "id": 3, "name": "RepairServices" },
+            { "id": 4, "name": "TrustedTechnician" },
+            { "id": 5, "name": "TopTechnician" },
+            { "id": 6, "name": "VipTechnician" },
+            { "id": 7, "name": "ProTechnician" },
+            { "id": 8, "name": "EliteTechnician" }
+        ]
+    },
+    {
+        "id": 17,
+        "niche": "Construction & Renovation Services",
+        "services": [
+            { "id": 1, "name": "Contractor" },
+            { "id": 2, "name": "Renovation" },
+            { "id": 3, "name": "RenovationServices" },
+            { "id": 4, "name": "TrustedContractor" },
+            { "id": 5, "name": "TopContractor" },
+            { "id": 6, "name": "VipContractor" },
+            { "id": 7, "name": "ProContractor" },
+            { "id": 8, "name": "EliteContractor" }
+        ]
+    },
+    {
+        "id": 18,
+        "niche": "Cleaning & Sanitation Services",
+        "services": [
+            { "id": 1, "name": "Cleaner" },
+            { "id": 2, "name": "Cleaning" },
+            { "id": 3, "name": "CleaningServices" },
+            { "id": 4, "name": "TrustedCleaner" },
+            { "id": 5, "name": "TopCleaner" },
+            { "id": 6, "name": "VipCleaner" },
+            { "id": 7, "name": "ProCleaner" },
+            { "id": 8, "name": "EliteCleaner" }
+        ]
+    },
+    {
+        "id": 19,
+        "niche": "Outdoor & Landscaping Services",
+        "services": [
+            { "id": 1, "name": "Landscaper" },
+            { "id": 2, "name": "Landscaping" },
+            { "id": 3, "name": "LandscapingServices" },
+            { "id": 4, "name": "TrustedLandscaper" },
+            { "id": 5, "name": "TopLandscaper" },
+            { "id": 6, "name": "VipLandscaper" },
+            { "id": 7, "name": "ProLandscaper" },
+            { "id": 8, "name": "EliteLandscaper" }
+        ]
+    },
+    {
+        "id": 20,
+        "niche": "Childcare & Family Services",
+        "services": [
+            { "id": 1, "name": "Nanny" },
+            { "id": 2, "name": "Childcare" },
+            { "id": 3, "name": "ChildcareServices" },
+            { "id": 4, "name": "TrustedNanny" },
+            { "id": 5, "name": "TopNanny" },
+            { "id": 6, "name": "VipNanny" },
+            { "id": 7, "name": "ProNanny" },
+            { "id": 8, "name": "EliteNanny" }
+        ]
+    },
+    {
+        "id": 21,
+        "niche": "Security Services",
+        "services": [
+            { "id": 1, "name": "SecurityGuard" },
+            { "id": 2, "name": "Security" },
+            { "id": 3, "name": "SecurityServices" },
+            { "id": 4, "name": "TrustedSecurityGuard" },
+            { "id": 5, "name": "TopSecurityGuard" },
+            { "id": 6, "name": "VipSecurityGuard" },
+            { "id": 7, "name": "ProSecurityGuard" },
+            { "id": 8, "name": "EliteSecurityGuard" }
+        ]
+    },
+    {
+        "id": 22,
+        "niche": "Fitness & Sports Services",
+        "services": [
+            { "id": 1, "name": "Trainer" },
+            { "id": 2, "name": "Fitness" },
+            { "id": 3, "name": "FitnessServices" },
+            { "id": 4, "name": "TrustedTrainer" },
+            { "id": 5, "name": "TopTrainer" },
+            { "id": 6, "name": "VipTrainer" },
+            { "id": 7, "name": "ProTrainer" },
+            { "id": 8, "name": "EliteTrainer" }
+        ]
+    },
+    {
+        "id": 23,
+        "niche": "E-commerce & Retail Services",
+        "services": [
+            { "id": 1, "name": "EcommerceSpecialist" },
+            { "id": 2, "name": "Ecommerce" },
+            { "id": 3, "name": "EcommerceServices" },
+            { "id": 4, "name": "TrustedEcommerceSpecialist" },
+            { "id": 5, "name": "TopEcommerceSpecialist" },
+            { "id": 6, "name": "VipEcommerceSpecialist" },
+            { "id": 7, "name": "ProEcommerceSpecialist" },
+            { "id": 8, "name": "EliteEcommerceSpecialist" }
+        ]
+    },
+    {
+        "id": 24,
+        "niche": "Marketing & Advertising Services",
+        "services": [
+            { "id": 1, "name": "Marketer" },
+            { "id": 2, "name": "Marketing" },
+            { "id": 3, "name": "MarketingServices" },
+            { "id": 4, "name": "TrustedMarketer" },
+            { "id": 5, "name": "TopMarketer" },
+            { "id": 6, "name": "VipMarketer" },
+            { "id": 7, "name": "ProMarketer" },
+            { "id": 8, "name": "EliteMarketer" }
+        ]
+    },
+    {
+        "id": 25,
+        "niche": "Consulting Services",
+        "services": [
+            { "id": 1, "name": "Advisor" },
+            { "id": 2, "name": "Consulting" },
+            { "id": 3, "name": "ConsultingServices" },
+            { "id": 4, "name": "TrustedAdvisor" },
+            { "id": 5, "name": "TopAdvisor" },
+            { "id": 6, "name": "VipAdvisor" },
+            { "id": 7, "name": "ProAdvisor" },
+            { "id": 8, "name": "EliteAdvisor" }
+        ]
+    },
+    {
+        "id": 26,
+        "niche": "Nonprofit & Community Services",
+        "services": [
+            { "id": 1, "name": "Coordinator" },
+            { "id": 2, "name": "CommunityService" },
+            { "id": 3, "name": "CommunityServices" },
+            { "id": 4, "name": "TrustedCoordinator" },
+            { "id": 5, "name": "TopCoordinator" },
+            { "id": 6, "name": "VipCoordinator" },
+            { "id": 7, "name": "ProCoordinator" },
+            { "id": 8, "name": "EliteCoordinator" }
+        ]
+    },
+    {
+        "id": 27,
+        "niche": "Agriculture & Farming Services",
+        "services": [
+            { "id": 1, "name": "Farmer" },
+            { "id": 2, "name": "Farming" },
+            { "id": 3, "name": "FarmingServices" },
+            { "id": 4, "name": "TrustedFarmer" },
+            { "id": 5, "name": "TopFarmer" },
+            { "id": 6, "name": "VipFarmer" },
+            { "id": 7, "name": "ProFarmer" },
+            { "id": 8, "name": "EliteFarmer" }
+        ]
+    },
+    {
+        "id": 28,
+        "niche": "Energy & Environmental Services",
+        "services": [
+            { "id": 1, "name": "EnergyConsultant" },
+            { "id": 2, "name": "Energy" },
+            { "id": 3, "name": "EnergyServices" },
+            { "id": 4, "name": "TrustedEnergyConsultant" },
+            { "id": 5, "name": "TopEnergyConsultant" },
+            { "id": 6, "name": "VipEnergyConsultant" },
+            { "id": 7, "name": "ProEnergyConsultant" },
+            { "id": 8, "name": "EliteEnergyConsultant" }
+        ]
+    },
+    {
+        "id": 29,
+        "niche": "Transportation Services",
+        "services": [
+            { "id": 1, "name": "Driver" },
+            { "id": 2, "name": "Transport" },
+            { "id": 3, "name": "TransportServices" },
+            { "id": 4, "name": "TrustedDriver" },
+            { "id": 5, "name": "TopDriver" },
+            { "id": 6, "name": "VipDriver" },
+            { "id": 7, "name": "ProDriver" },
+            { "id": 8, "name": "EliteDriver" }
+        ]
+    },
+    {
+        "id": 30,
+        "niche": "Senior & Assisted Living Services",
+        "services": [
+            { "id": 1, "name": "Caregiver" },
+            { "id": 2, "name": "SeniorCare" },
+            { "id": 3, "name": "SeniorCareServices" },
+            { "id": 4, "name": "TrustedCaregiver" },
+            { "id": 5, "name": "TopCaregiver" },
+            { "id": 6, "name": "VipCaregiver" },
+            { "id": 7, "name": "ProCaregiver" },
+            { "id": 8, "name": "EliteCaregiver" }
+        ]
+    },
+    {
+        "id": 31,
+        "niche": "Entertainment & Recreation Services",
+        "services": [
+            { "id": 1, "name": "Entertainer" },
+            { "id": 2, "name": "Entertainment" },
+            { "id": 3, "name": "EntertainmentServices" },
+            { "id": 4, "name": "TrustedEntertainer" },
+            { "id": 5, "name": "TopEntertainer" },
+            { "id": 6, "name": "VipEntertainer" },
+            { "id": 7, "name": "ProEntertainer" },
+            { "id": 8, "name": "EliteEntertainer" }
+        ]
+    },
+    {
+        "id": 32,
+        "niche": "Food & Catering Services",
+        "services": [
+            { "id": 1, "name": "Chef" },
+            { "id": 2, "name": "Catering" },
+            { "id": 3, "name": "CateringServices" },
+            { "id": 4, "name": "TrustedChef" },
+            { "id": 5, "name": "TopChef" },
+            { "id": 6, "name": "VipChef" },
+            { "id": 7, "name": "ProChef" },
+            { "id": 8, "name": "EliteChef" }
+        ]
+    },
+    {
+        "id": 33,
+        "niche": "Printing & Publishing Services",
+        "services": [
+            { "id": 1, "name": "Printer" },
+            { "id": 2, "name": "Printing" },
+            { "id": 3, "name": "PrintingServices" },
+            { "id": 4, "name": "TrustedPrinter" },
+            { "id": 5, "name": "TopPrinter" },
+            { "id": 6, "name": "VipPrinter" },
+            { "id": 7, "name": "ProPrinter" },
+            { "id": 8, "name": "ElitePrinter" }
+        ]
+    },
+    {
+        "id": 34,
+        "niche": "Telecommunications Services",
+        "services": [
+            { "id": 1, "name": "NetworkEngineer" },
+            { "id": 2, "name": "Telecom" },
+            { "id": 3, "name": "TelecomServices" },
+            { "id": 4, "name": "TrustedNetworkEngineer" },
+            { "id": 5, "name": "TopNetworkEngineer" },
+            { "id": 6, "name": "VipNetworkEngineer" },
+            { "id": 7, "name": "ProNetworkEngineer" },
+            { "id": 8, "name": "EliteNetworkEngineer" }
+        ]
+    },
+    {
+        "id": 35,
+        "niche": "Medical & Dental Services",
+        "services": [
+            { "id": 1, "name": "Dentist" },
+            { "id": 2, "name": "Medical" },
+            { "id": 3, "name": "MedicalServices" },
+            { "id": 4, "name": "TrustedDentist" },
+            { "id": 5, "name": "TopDentist" },
+            { "id": 6, "name": "VipDentist" },
+            { "id": 7, "name": "ProDentist" },
+            { "id": 8, "name": "EliteDentist" }
+        ]
+    },
+    {
+        "id": 36,
+        "niche": "Mental Health Services",
+        "services": [
+            { "id": 1, "name": "Therapist" },
+            { "id": 2, "name": "Counseling" },
+            { "id": 3, "name": "CounselingServices" },
+            { "id": 4, "name": "TrustedTherapist" },
+            { "id": 5, "name": "TopTherapist" },
+            { "id": 6, "name": "VipTherapist" },
+            { "id": 7, "name": "ProTherapist" },
+            { "id": 8, "name": "EliteTherapist" }
+        ]
+    },
+    {
+        "id": 37,
+        "niche": "Insurance Services",
+        "services": [
+            { "id": 1, "name": "InsuranceAgent" },
+            { "id": 2, "name": "Insurance" },
+            { "id": 3, "name": "InsuranceServices" },
+            { "id": 4, "name": "TrustedInsuranceAgent" },
+            { "id": 5, "name": "TopInsuranceAgent" },
+            { "id": 6, "name": "VipInsuranceAgent" },
+            { "id": 7, "name": "ProInsuranceAgent" },
+            { "id": 8, "name": "EliteInsuranceAgent" }
+        ]
+    },
+    {
+        "id": 38,
+        "niche": "Travel & Immigration Services",
+        "services": [
+            { "id": 1, "name": "ImmigrationConsultant" },
+            { "id": 2, "name": "Immigration" },
+            { "id": 3, "name": "ImmigrationServices" },
+            { "id": 4, "name": "TrustedImmigrationConsultant" },
+            { "id": 5, "name": "TopImmigrationConsultant" },
+            { "id": 6, "name": "VipImmigrationConsultant" },
+            { "id": 7, "name": "ProImmigrationConsultant" },
+            { "id": 8, "name": "EliteImmigrationConsultant" }
+        ]
+    },
+    {
+        "id": 39,
+        "niche": "Photography & Videography Services",
+        "services": [
+            { "id": 1, "name": "Photographer" },
+            { "id": 2, "name": "Videographer" },
+            { "id": 3, "name": "PhotoVideoServices" },
+            { "id": 4, "name": "TrustedPhotographer" },
+            { "id": 5, "name": "TopPhotographer" },
+            { "id": 6, "name": "VipPhotographer" },
+            { "id": 7, "name": "ProPhotographer" },
+            { "id": 8, "name": "ElitePhotographer" }
+        ]
+    },
+    {
+        "id": 40,
+        "niche": "Staffing & Recruiting Services",
+        "services": [
+            { "id": 1, "name": "Recruiter" },
+            { "id": 2, "name": "Staffing" },
+            { "id": 3, "name": "StaffingServices" },
+            { "id": 4, "name": "TrustedRecruiter" },
+            { "id": 5, "name": "TopRecruiter" },
+            { "id": 6, "name": "VipRecruiter" },
+            { "id": 7, "name": "ProRecruiter" },
+            { "id": 8, "name": "EliteRecruiter" }
+        ]
+    },
+    {
+        "id": 41,
+        "niche": "Waste Management Services",
+        "services": [
+            { "id": 1, "name": "WasteManager" },
+            { "id": 2, "name": "WasteManagement" },
+            { "id": 3, "name": "WasteManagementServices" },
+            { "id": 4, "name": "TrustedWasteManager" },
+            { "id": 5, "name": "TopWasteManager" },
+            { "id": 6, "name": "VipWasteManager" },
+            { "id": 7, "name": "ProWasteManager" },
+            { "id": 8, "name": "EliteWasteManager" }
+        ]
+    },
+    {
+        "id": 42,
+        "niche": "Training & Certification Services",
+        "services": [
+            { "id": 1, "name": "Instructor" },
+            { "id": 2, "name": "Trainer" },
+            { "id": 3, "name": "TrainingServices" },
+            { "id": 4, "name": "TrustedInstructor" },
+            { "id": 5, "name": "TopInstructor" },
+            { "id": 6, "name": "VipInstructor" },
+            { "id": 7, "name": "ProInstructor" },
+            { "id": 8, "name": "EliteInstructor" }
+        ]
+    },
+    {
+        "id": 43,
+        "niche": "Home Automation & Smart Tech Services",
+        "services": [
+            { "id": 1, "name": "SmartHomeInstaller" },
+            { "id": 2, "name": "HomeAutomation" },
+            { "id": 3, "name": "HomeAutomationServices" },
+            { "id": 4, "name": "TrustedSmartHomeInstaller" },
+            { "id": 5, "name": "TopSmartHomeInstaller" },
+            { "id": 6, "name": "VipSmartHomeInstaller" },
+            { "id": 7, "name": "ProSmartHomeInstaller" },
+            { "id": 8, "name": "EliteSmartHomeInstaller" }
+        ]
+    },
+    {
+        "id": 44,
+        "niche": "Mobile & App Services",
+        "services": [
+            { "id": 1, "name": "AppDeveloper" },
+            { "id": 2, "name": "MobileDeveloper" },
+            { "id": 3, "name": "AppDevelopmentServices" },
+            { "id": 4, "name": "TrustedAppDeveloper" },
+            { "id": 5, "name": "TopAppDeveloper" },
+            { "id": 6, "name": "VipAppDeveloper" },
+            { "id": 7, "name": "ProAppDeveloper" },
+            { "id": 8, "name": "EliteAppDeveloper" }
+        ]
+    },
+    {
+        "id": 45,
+        "niche": "Research & Data Services",
+        "services": [
+            { "id": 1, "name": "DataAnalyst" },
+            { "id": 2, "name": "Researcher" },
+            { "id": 3, "name": "DataServices" },
+            { "id": 4, "name": "TrustedDataAnalyst" },
+            { "id": 5, "name": "TopDataAnalyst" },
+            { "id": 6, "name": "VipDataAnalyst" },
+            { "id": 7, "name": "ProDataAnalyst" },
+            { "id": 8, "name": "EliteDataAnalyst" }
+        ]
+    },
+    {
+        "id": 46,
+        "niche": "Interior Design Services",
+        "services": [
+            { "id": 1, "name": "InteriorDesigner" },
+            { "id": 2, "name": "InteriorDesign" },
+            { "id": 3, "name": "InteriorDesignServices" },
+            { "id": 4, "name": "TrustedInteriorDesigner" },
+            { "id": 5, "name": "TopInteriorDesigner" },
+            { "id": 6, "name": "VipInteriorDesigner" },
+            { "id": 7, "name": "ProInteriorDesigner" },
+            { "id": 8, "name": "EliteInteriorDesigner" }
+        ]
+    },
+    {
+        "id": 47,
+        "niche": "Vehicle Rental & Sharing Services",
+        "services": [
+            { "id": 1, "name": "RentalAgent" },
+            { "id": 2, "name": "VehicleRental" },
+            { "id": 3, "name": "RentalServices" },
+            { "id": 4, "name": "TrustedRentalAgent" },
+            { "id": 5, "name": "TopRentalAgent" },
+            { "id": 6, "name": "VipRentalAgent" },
+            { "id": 7, "name": "ProRentalAgent" },
+            { "id": 8, "name": "EliteRentalAgent" }
+        ]
+    },
+    {
+        "id": 48,
+        "niche": "Marine & Boating Services",
+        "services": [
+            { "id": 1, "name": "BoatCaptain" },
+            { "id": 2, "name": "Boating" },
+            { "id": 3, "name": "BoatingServices" },
+            { "id": 4, "name": "TrustedBoatCaptain" },
+            { "id": 5, "name": "TopBoatCaptain" },
+            { "id": 6, "name": "VipBoatCaptain" },
+            { "id": 7, "name": "ProBoatCaptain" },
+            { "id": 8, "name": "EliteBoatCaptain" }
+        ]
+    },
+    {
+        "id": 49,
+        "niche": "Aviation Services",
+        "services": [
+            { "id": 1, "name": "Pilot" },
+            { "id": 2, "name": "Aviation" },
+            { "id": 3, "name": "AviationServices" },
+            { "id": 4, "name": "TrustedPilot" },
+            { "id": 5, "name": "TopPilot" },
+            { "id": 6, "name": "VipPilot" },
+            { "id": 7, "name": "ProPilot" },
+            { "id": 8, "name": "ElitePilot" }
+        ]
+    },
+    {
+        "id": 50,
+        "niche": "Museum & Cultural Services",
+        "services": [
+            { "id": 1, "name": "Curator" },
+            { "id": 2, "name": "Cultural" },
+            { "id": 3, "name": "CulturalServices" },
+            { "id": 4, "name": "TrustedCurator" },
+            { "id": 5, "name": "TopCurator" },
+            { "id": 6, "name": "VipCurator" },
+            { "id": 7, "name": "ProCurator" },
+            { "id": 8, "name": "EliteCurator" }
+        ]
+    },
+    {
+        "id": 51,
+        "niche": "Gaming & Esports Services",
+        "services": [
+            { "id": 1, "name": "GameCoach" },
+            { "id": 2, "name": "Esports" },
+            { "id": 3, "name": "EsportsServices" },
+            { "id": 4, "name": "TrustedGameCoach" },
+            { "id": 5, "name": "TopGameCoach" },
+            { "id": 6, "name": "VipGameCoach" },
+            { "id": 7, "name": "ProGameCoach" },
+            { "id": 8, "name": "EliteGameCoach" }
+        ]
+    },
+    {
+        "id": 52,
+        "niche": "Blockchain & Web3 Services",
+        "services": [
+            { "id": 1, "name": "BlockchainDeveloper" },
+            { "id": 2, "name": "Web3Developer" },
+            { "id": 3, "name": "BlockchainServices" },
+            { "id": 4, "name": "TrustedBlockchainDeveloper" },
+            { "id": 5, "name": "TopBlockchainDeveloper" },
+            { "id": 6, "name": "VipBlockchainDeveloper" },
+            { "id": 7, "name": "ProBlockchainDeveloper" },
+            { "id": 8, "name": "EliteBlockchainDeveloper" }
+        ]
+    }
+]
