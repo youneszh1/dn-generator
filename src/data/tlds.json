@@ -1,12 +1,51 @@
 [
     {
         "all-tlds":[
-
+            "com",
+            "net",
+            "org",
+            "info",
+            "biz",
+            "co",
+            "io",
+            "app",
+            "dev",
+            "ai",
+            "tech",
+            "online",
+            "site",
+            "store",
+            "shop",
+            "blog",
+            "me"
         ]
     },
     {
         "popular-tlds":[
-            
+            "com",
+            "net",
+            "org",
+            "info",
+            "biz",
+            "co",
+            "io",
+            "app",
+            "dev",
+            "ai"
+        ]
+    },
+    {
+        "country-code-tlds":[
+            "us",
+            "uk",
+            "ca",
+            "au",
+            "de",
+            "fr",
+            "in",
+            "jp",
+            "cn",
+            "ru"
         ]
     }
 ]
