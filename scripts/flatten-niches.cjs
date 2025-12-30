@@ -8,12 +8,13 @@ const dest = path.join(__dirname, '..', 'src', 'data', 'niches-services.json');
 const raw = fs.readFileSync(src, 'utf8');
 const all = (0, eval)('(' + raw + ')');
 
-// Drop prefixed variants.
+// Drop prefixed variants and renumber services sequentially.
 const bad = /^(Top|Elite|Vip|Pro|Trusted)/;
-const filtered = all.map(n => ({
-    ...n,
-    services: n.services.filter(s => !bad.test(s.name)),
-}));
+const filtered = all.map(n => {
+    const trimmed = n.services.filter(s => !bad.test(s.name));
+    const renumbered = trimmed.map((s, idx) => ({ ...s, id: idx + 1 }));
+    return { ...n, services: renumbered };
+});
 
 const out = ['['];
 filtered.forEach((n, i) => {
