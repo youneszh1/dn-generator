@@ -10,7 +10,7 @@ type ContentShellProps = {
 const ContentShell: React.FC<ContentShellProps> = ({ children }) => {
   return (
     <Surface className="h-screen min-h-[60vh]">
-      <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      {/* <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div className="space-y-1">
           <p className="text-xs uppercase tracking-[0.2em] text-foreground/60">Generator</p>
           <h1 className="text-2xl font-semibold text-foreground md:text-3xl">
@@ -27,8 +27,8 @@ const ContentShell: React.FC<ContentShellProps> = ({ children }) => {
             className="h-11 rounded-xl border border-border bg-transparent text-foreground placeholder:text-foreground/40"
           />
         </div>
-      </div>
-      <div className="h-1/2 mt-6 rounded-xl border border-dashed border-border/80 p-4 text-sm text-foreground/70">
+      </div> */}
+      <div className="h-full  rounded-xl border border-dashed border-border/80 p-4 text-sm text-foreground/70">
         {children}
       </div>
 

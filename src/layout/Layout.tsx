@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from "react"
 import { ThemeProvider } from "next-themes"
 import { Outlet } from "react-router-dom"
 
-import ContentShell from "@/layout/ContentShell"
+import ContentShell from "@/layout/Content"
 import Navbar from "@/layout/Navbar"
 import Sidebar from "@/layout/Sidebar"
 import { useIsMobile } from "@/hooks/use-mobile"

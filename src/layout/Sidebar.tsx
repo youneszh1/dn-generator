@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react"
+import { Link } from "react-router-dom"
 import { FiChevronRight, FiGlobe, FiGrid, FiSearch, FiX } from "react-icons/fi"
 
 import { Button } from "@/components/ui/button"
@@ -11,6 +12,7 @@ type NavItem = {
   label: string
   helper?: string
   icon: React.ReactNode
+  href: string
 }
 
 type SidebarProps = {
@@ -20,9 +22,8 @@ type SidebarProps = {
 }
 
 const navItems: NavItem[] = [
-  { label: "Overview", icon: <FiGrid className="h-4 w-4" /> },
-  { label: "Domain Ideas", helper: "Live", icon: <FiGlobe className="h-4 w-4" /> },
-  { label: "Search", helper: "Beta", icon: <FiSearch className="h-4 w-4" /> },
+  { label: "Home", icon: <FiGrid className="h-4 w-4" />, href: "/" },
+  { label: "Domain Generators", icon: <FiGlobe className="h-4 w-4" />, href: "/generators" },
 ]
 
 const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
@@ -128,9 +129,10 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
 
         <div className="space-y-1 flex-1">
           {navItems.map((item) => (
-            <button
+            <Link
               key={item.label}
-              type="button"
+              to={item.href}
+              onClick={isMobile ? onClose : undefined}
               className={cn(
                 "group flex w-full items-center gap-3 rounded-xl border border-transparent px-3 py-3 text-left transition-colors",
                 "hover:border-border hover:bg-foreground/5"
@@ -148,7 +150,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, isMobile }) => {
                 ) : null}
                 <FiChevronRight className="h-4 w-4 text-foreground/40 transition group-hover:translate-x-0.5 group-hover:text-foreground/70" />
               </div>
-            </button>
+            </Link>
           ))}
         </div>
 
